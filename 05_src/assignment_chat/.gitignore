@@ -1,0 +1,47 @@
+# Environment variables and secrets
+.env
+.secrets
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Data directories
+data/
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Documents (PDFs may be large or proprietary)
+documents/*.pdf
+
+# Gradio cache
+gradio_cached_examples/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
